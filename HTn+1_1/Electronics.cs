@@ -1,5 +1,4 @@
-﻿using HTn_1_1;
-using System.Diagnostics;
+﻿using System.Diagnostics;
 
 public class Electronics : Product
 {
